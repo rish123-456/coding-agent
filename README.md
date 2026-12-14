@@ -5,7 +5,7 @@ bug, edits files, runs the tests, reads the failures, and retries** until the fi
 returns a reviewable `git diff`.
 
 The agent loop, tools, sandbox, context management and benchmark harness are **written from scratch**, with no
-LangChain, LangGraph or CrewAI, so every design decision is visible in about 600 lines of Python.
+LangChain, LangGraph or CrewAI, so every design decision is visible in about 800 lines of Python.
 
 ```mermaid
 flowchart TD

@@ -1,0 +1,7 @@
+{
+  "id": "01-word-count",
+  "title": "word_count miscounts repeated whitespace",
+  "category": "bug",
+  "difficulty": "easy",
+  "test_cmd": "python -m pytest -q"
+}

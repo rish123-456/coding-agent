@@ -1,0 +1,7 @@
+{
+  "id": "02-leap-year",
+  "title": "February has 29 days in 1900",
+  "category": "bug",
+  "difficulty": "easy",
+  "test_cmd": "python -m pytest -q"
+}

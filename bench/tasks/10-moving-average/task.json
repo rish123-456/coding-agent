@@ -1,0 +1,7 @@
+{
+  "id": "10-moving-average",
+  "title": "Feature: add moving_average",
+  "category": "feature",
+  "difficulty": "medium",
+  "test_cmd": "python -m pytest -q"
+}

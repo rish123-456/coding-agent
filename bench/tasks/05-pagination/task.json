@@ -1,0 +1,7 @@
+{
+  "id": "05-pagination",
+  "title": "Off-by-one errors in pagination",
+  "category": "bug",
+  "difficulty": "medium",
+  "test_cmd": "python -m pytest -q"
+}

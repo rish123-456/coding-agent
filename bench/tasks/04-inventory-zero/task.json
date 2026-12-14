@@ -1,0 +1,7 @@
+{
+  "id": "04-inventory-zero",
+  "title": "Sold-out items still listed",
+  "category": "bug",
+  "difficulty": "easy",
+  "test_cmd": "python -m pytest -q"
+}

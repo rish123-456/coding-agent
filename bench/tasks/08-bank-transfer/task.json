@@ -1,0 +1,7 @@
+{
+  "id": "08-bank-transfer",
+  "title": "Failed transfer loses money",
+  "category": "bug",
+  "difficulty": "hard",
+  "test_cmd": "python -m pytest -q"
+}

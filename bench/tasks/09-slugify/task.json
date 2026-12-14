@@ -1,0 +1,7 @@
+{
+  "id": "09-slugify",
+  "title": "slugify keeps repeated hyphens and drops accented letters",
+  "category": "bug",
+  "difficulty": "medium",
+  "test_cmd": "python -m pytest -q"
+}

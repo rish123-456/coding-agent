@@ -1,0 +1,7 @@
+{
+  "id": "03-cart-discount",
+  "title": "Percentage discount subtracted as a flat amount",
+  "category": "bug",
+  "difficulty": "easy",
+  "test_cmd": "python -m pytest -q"
+}

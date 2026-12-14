@@ -1,0 +1,7 @@
+{
+  "id": "06-lru-cache",
+  "title": "LRU cache evicts the most recently used key",
+  "category": "bug",
+  "difficulty": "medium",
+  "test_cmd": "python -m pytest -q"
+}

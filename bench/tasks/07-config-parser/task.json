@@ -1,0 +1,7 @@
+{
+  "id": "07-config-parser",
+  "title": "Config parser breaks on '=' in values",
+  "category": "bug",
+  "difficulty": "medium",
+  "test_cmd": "python -m pytest -q"
+}
